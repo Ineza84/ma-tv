@@ -15,13 +15,6 @@
       "status": "pc_tested_rights_unconfirmed"
     },
     {
-      "id": "m6",
-      "name": "M6",
-      "enabled": true,
-      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
-      "status": "pc_tested_rights_unconfirmed"
-    },
-    {
       "id": "france2",
       "name": "France 2",
       "enabled": true,
@@ -43,11 +36,32 @@
       "status": "ffmpeg_1080p_tested_rights_unconfirmed"
     },
     {
+      "id": "m6",
+      "name": "M6",
+      "enabled": true,
+      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+      "status": "pc_tested_rights_unconfirmed"
+    },
+    {
+      "id": "arte",
+      "name": "Arte",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8",
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
+    },
+    {
       "id": "w9",
       "name": "W9",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
       "status": "ffmpeg_1080p_tested_rights_unconfirmed"
+    },
+    {
+      "id": "6ter",
+      "name": "6ter",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
+      "status": "ffmpeg_720p_tested_rights_unconfirmed"
     }
   ]
 }

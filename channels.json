@@ -1,4 +1,3 @@
-
 {
   "channels": [
     {
@@ -25,30 +24,30 @@
     {
       "id": "france2",
       "name": "France 2",
-      "enabled": false,
-      "url": null,
-      "status": "untested"
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
     },
     {
       "id": "france3",
       "name": "France 3",
-      "enabled": false,
-      "url": null,
-      "status": "untested"
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
     },
     {
       "id": "france5",
       "name": "France 5",
-      "enabled": false,
-      "url": null,
-      "status": "untested"
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
     },
     {
       "id": "w9",
       "name": "W9",
-      "enabled": false,
-      "url": null,
-      "status": "untested"
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
     }
   ]
 }

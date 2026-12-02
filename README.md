@@ -1,19 +1,19 @@
-# Ma TV — V0.3
+# Bouquet TV — V0.4.0
 
-Lecteur statique pour navigateur TV. GitHub héberge l'interface et le catalogue, pas les vidéos.
+Version principale candidate, à valider sur Philips Titan OS. Hébergement statique GitHub Pages ; aucun serveur personnel requis.
 
-## Publication
-1. Créer un dépôt public `ma-tv` sur GitHub.
-2. Importer les trois fichiers à la racine du dépôt (pas le ZIP).
-3. Settings > Pages > Deploy from a branch > main > /(root) > Save.
-4. Ouvrir l'adresse fournie par GitHub Pages sur le Philips et l'ajouter aux favoris.
-5. Tester la démonstration avec les flèches, OK, puis Plein écran. OK ou Retour pour sortir si la touche est transmise par le navigateur. Le mode de secours occupe le viewport si le plein écran natif est indisponible.
+## Déploiement
+Importer index.html, channels.json, README.md et backup-v034.html à la racine du dépôt. Conserver favicon.ico, tv-test.html et remote-test.html existants. La sauvegarde V0.3.4 locale utilise le catalogue courant (sans démonstration).
 
-## Catalogue
-Modifier `channels.json` depuis le PC. Le catalogue est rechargé à chaque ouverture ; un délai de propagation GitHub Pages reste possible. Une source activée doit disposer d'une URL HTTPS dont la publication et la lecture sont autorisées. Le dépôt est public : ne jamais y mettre des liens privés, des jetons ou des sources non autorisées. TF1 et M6 ont été testées sur PC mais leurs droits ne sont pas établis ; elles restent désactivées. France 2, France 3, France 5 et W9 restent non testées et désactivées. Seul le flux public de démonstration est actif. Le champ status est documentaire.
+## Navigation
+- Clic/OK sur une chaîne : lecture plein écran. P+ (PageUp/33) et P− (PageDown/34) : zapping en boucle en plein écran ; ChannelUp/Down également reconnus. Volume laissé au système.
+- Retour (Backspace/8) : ferme les réglages ou quitte le plein écran ; dans le catalogue, revient dans l’historique si disponible, sinon comportement natif du navigateur. Escape ne déclenche pas de navigation historique.
+- Curseur visible dans le catalogue. Le masquage CSS en plein écran n’a pas fonctionné sur le Philips testé.
+- Mode directionnel expérimental : ajouter ?remote=1 à l’adresse. Convertit les petits déplacements en focus et OK en activation. Limites aux bords de l’écran ; revenir à l’adresse sans paramètre pour retrouver le curseur classique.
+- Qualité mémorisée par chaîne ; TF1 720p par défaut, autres en automatique. 6ter maximum constaté 720p. HLS.js inchangé.
 
-## Fonctionnement
-Sélection au clavier directionnel et OK (Enter), qualité automatique par défaut, choix manuel dans Réglages, mémorisation locale de la dernière chaîne, trois tentatives de reconnexion sur erreur fatale temporaire. Pas de relance sur refus HTTP explicite 401/403/404/451. Un bouton Démarrer n'apparaît qu'en cas de blocage de lecture ou d'erreur récupérable. Pas de bouton Actualiser. La résolution est affichée hors du lecteur, jamais dans le plein écran. HLS.js est chargé depuis jsDelivr (version 1.7.4). Le site ne contourne pas CORS, DRM ou les restrictions territoriales. La réception des touches spécifiques et l'autoplay restent à vérifier sur Titan OS.
+## Validation
+Plein écran, Retour depuis plein écran et réglages accessibles constatés sur le téléviseur avec le lecteur expérimental. Zapping corrigé et Retour catalogue à retester sur la version principale. Ne pas considérer le mode directionnel comme validé.
 
-## Test local facultatif
-`python -m http.server 8000`, puis http://localhost:8000/ ; le catalogue nécessite HTTP(S).
+## Sources
+Les URL sont conservées à l’identique du catalogue local précédent, hormis la démonstration. La disponibilité technique ne vaut pas autorisation de lecture ou de publication ; vérifier les droits et n’utiliser que des sources autorisées. Aucun contournement DRM ou géographique.

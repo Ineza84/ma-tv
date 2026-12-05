@@ -5,56 +5,100 @@
       "name": "TF1",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
-      "status": "pc_tested_rights_unconfirmed"
+      "status": "pc_tested_rights_unconfirmed",
+      "language": "fr"
     },
     {
       "id": "france2",
       "name": "France 2",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
-      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed",
+      "language": "fr"
     },
     {
       "id": "france3",
       "name": "France 3",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
-      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed",
+      "language": "fr"
+    },
+    {
+      "id": "france4",
+      "name": "France 4",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
+      "status": "famelack_candidate_rights_unconfirmed",
+      "language": "fr",
+      "famelack_id": "x4BIIx4CJ3TF95"
     },
     {
       "id": "france5",
       "name": "France 5",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
-      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed",
+      "language": "fr"
     },
     {
       "id": "m6",
       "name": "M6",
       "enabled": true,
       "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
-      "status": "pc_tested_rights_unconfirmed"
+      "status": "pc_tested_rights_unconfirmed",
+      "language": "fr"
     },
     {
       "id": "arte",
       "name": "Arte",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8",
-      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed",
+      "language": "fr"
     },
     {
       "id": "w9",
       "name": "W9",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
-      "status": "ffmpeg_1080p_tested_rights_unconfirmed"
+      "status": "ffmpeg_1080p_tested_rights_unconfirmed",
+      "language": "fr"
     },
     {
       "id": "6ter",
       "name": "6ter",
       "enabled": true,
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
-      "status": "ffmpeg_720p_tested_rights_unconfirmed"
+      "status": "ffmpeg_720p_tested_rights_unconfirmed",
+      "language": "fr"
+    },
+    {
+      "id": "tfx",
+      "name": "TFX",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8",
+      "status": "famelack_candidate_rights_unconfirmed",
+      "language": "fr",
+      "famelack_id": "xr9GORhfEbIqas"
+    },
+    {
+      "id": "tf1seriesfilms",
+      "name": "TF1 Séries Films",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8",
+      "status": "famelack_candidate_rights_unconfirmed",
+      "language": "fr",
+      "famelack_id": "SGCez0VJRFjGUW"
+    },
+    {
+      "id": "africanewsfr",
+      "name": "Africanews French",
+      "enabled": true,
+      "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8",
+      "status": "famelack_candidate_rights_unconfirmed",
+      "language": "fr",
+      "famelack_id": "JYn1ySxy92KPFz"
     }
   ]
 }

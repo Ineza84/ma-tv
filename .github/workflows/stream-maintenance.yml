@@ -1,0 +1,71 @@
+name: Ma-TV - Maintenance et publication
+on:
+  schedule:
+    - cron: '0 5 * * *'
+      timezone: Europe/Lisbon
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: matv-publication
+  cancel-in-progress: false
+jobs:
+  maintenance:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Installer FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Vérifier les flux
+        run: python3 scripts/check_streams.py
+      - name: Enregistrer les changements validés
+        run: |
+          git add channels.json stream-history.jsonl
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Ma-TV: maintenance automatique des flux'
+            git push origin HEAD:main
+          fi
+      - name: Rapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: matv-stream-report
+          path: stream-report.json
+          if-no-files-found: warn
+          retention-days: 30
+  publish:
+    needs: maintenance
+    if: always() && (needs.maintenance.result == 'success' || (github.event_name == 'push' && needs.maintenance.result == 'skipped'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - name: Préparer le site
+        run: |
+          mkdir site
+          cp *.html channels.json favicon.ico site/
+          cp -r flags site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment

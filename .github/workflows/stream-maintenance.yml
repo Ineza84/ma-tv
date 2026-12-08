@@ -64,8 +64,12 @@ jobs:
           mkdir site
           cp *.html *.png channels.json favicon.ico site/
           cp -r flags site/
-      - uses: actions/upload-pages-artifact@v3
+            - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
+      - name: Attendre la disponibilité de l'archive
+        run: sleep 60
+
       - uses: actions/deploy-pages@v4
         id: deployment
